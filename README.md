@@ -56,3 +56,5 @@ Sentiment Prediction (Positive/Negative/Neutral)
 Confidence Percentage
 Clean and interactive web interface
 Instant AI-powered text analysis
+
+Made by Pradeepta Santra
